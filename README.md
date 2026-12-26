@@ -4,10 +4,6 @@ A lightweight command-line file and folder encryption tool for Windows.
 
 Installation
 
-Download the latest executable into your user bin directory:
-
-cmd
-if not exist "%USERPROFILE%\bin" mkdir "%USERPROFILE%\bin"
 curl -L https://github.com/chloochloo3/icat/raw/refs/heads/main/icat.exe -o "%USERPROFILE%\bin\ie.exe"
 
 
