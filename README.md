@@ -1,10 +1,10 @@
-Indie Encrypter (ie)
+Indie Encrypter (icat)
 
 A lightweight command-line file and folder encryption tool for Windows.
 
 Installation
 
-curl -L https://github.com/chloochloo3/icat/raw/refs/heads/main/icat.exe -o "%USERPROFILE%\bin\ie.exe"
+curl -L https://github.com/chloochloo3/icat/raw/refs/heads/main/icat.exe -o "%USERPROFILE%\bin\icat.exe"
 
 
 Make sure %USERPROFILE%\bin is included in your Windows PATH environment variable.
